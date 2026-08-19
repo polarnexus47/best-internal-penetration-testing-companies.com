@@ -91,6 +91,20 @@ JSONLD
   scalar "$page" "{{PATH}}" "$urlpath"
   scalar "$page" "{{LAST_UPDATED}}" "$LAST_UPDATED"
 
+  # Source files write internal paths root-absolute (/css/global.css, /methodology/).
+  # Rewrite them relative to this page's depth so the site works from a domain root
+  # AND from a subpath such as a GitHub Pages project URL. Absolute https:// URLs
+  # (canonical, og:url, vendor links) are untouched.
+  depth=$(printf '%s' "$outfile" | tr -cd '/' | wc -c | tr -d ' ')
+  up=""
+  i=0
+  while [ "$i" -lt "$depth" ]; do up="../$up"; i=$((i + 1)); done
+  sed -i \
+    -e "s@\(href\|src\)=\"/\"@\1=\"${up:-./}\"@g" \
+    -e "s@\(href\|src\)=\"/#@\1=\"${up}#@g" \
+    -e "s@\(href\|src\)=\"/\([^/\"]\)@\1=\"${up}\2@g" \
+    "$page"
+
   mv "$page" "$outfile"
   printf '  built %-52s %s\n' "$outfile" "$(wc -c < "$outfile" | tr -d ' ') bytes"
 }
