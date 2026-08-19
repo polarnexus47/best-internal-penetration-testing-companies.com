@@ -69,3 +69,17 @@ wide tables and the attack-chain rail scroll inside their own containers on smal
 `images/logos/` holds official logos and site icons fetched from each vendor's own site, used
 nominatively to identify the services being compared. Two plates render on a dark background
 (`data-plate="dark"`) because those logos are white-on-transparent. Every plate is the same size.
+
+## Paths and hosting
+
+`content/` and `components/` write internal paths root-absolute (`/css/global.css`,
+`/methodology/`). `build.sh` rewrites them to be relative to each page's depth on output,
+so the same build serves correctly both from a domain root and from a GitHub Pages project
+subpath such as `https://<user>.github.io/<repo>/`. Keep writing root-absolute paths in the
+sources — the rewrite handles the rest.
+
+Canonical URLs, `og:url`, `sitemap.xml` and `robots.txt` always point at the production
+domain `best-internal-penetration-testing-companies.com`. While the site is served from a
+`github.io` URL those canonicals point elsewhere, which is what you want — the preview host
+should not be indexed. To serve the production domain, add a `CNAME` file containing the
+bare domain and point DNS at GitHub Pages.
