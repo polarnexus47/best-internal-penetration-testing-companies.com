@@ -1,0 +1,18 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Internal penetration testing cost in the UAE",
+  "description": "Estimated 2026 pricing ranges for internal penetration testing in the UAE, broken down by company size, Active Directory complexity and network segmentation.",
+  "url": "https://best-internal-penetration-testing-companies.com/internal-penetration-testing-cost-uae/",
+  "inLanguage": "en",
+  "about": [
+    {"@type": "Thing", "name": "Internal penetration testing"},
+    {"@type": "Thing", "name": "Penetration testing pricing"},
+    {"@type": "Place", "name": "United Arab Emirates"}
+  ],
+  "author": {"@type": "Organization", "name": "best-internal-penetration-testing-companies.com"},
+  "publisher": {"@type": "Organization", "name": "best-internal-penetration-testing-companies.com", "url": "https://best-internal-penetration-testing-companies.com/"},
+  "isPartOf": {"@type": "WebSite", "name": "Internal Pentest Ranking UAE", "url": "https://best-internal-penetration-testing-companies.com/"}
+}
+</script>

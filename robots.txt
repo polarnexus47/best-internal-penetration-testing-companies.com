@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://best-internal-penetration-testing-companies.com/sitemap.xml

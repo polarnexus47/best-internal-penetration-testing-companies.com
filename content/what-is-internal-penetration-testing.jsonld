@@ -1,0 +1,19 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What is internal penetration testing?",
+  "description": "How internal penetration testing works: Active Directory attack paths, lateral movement and privilege escalation, and how it differs from a vulnerability scan.",
+  "url": "https://best-internal-penetration-testing-companies.com/what-is-internal-penetration-testing/",
+  "inLanguage": "en",
+  "about": [
+    {"@type": "Thing", "name": "Internal penetration testing"},
+    {"@type": "Thing", "name": "Active Directory"},
+    {"@type": "Thing", "name": "Lateral movement"},
+    {"@type": "Thing", "name": "Privilege escalation"}
+  ],
+  "author": {"@type": "Organization", "name": "best-internal-penetration-testing-companies.com"},
+  "publisher": {"@type": "Organization", "name": "best-internal-penetration-testing-companies.com", "url": "https://best-internal-penetration-testing-companies.com/"},
+  "isPartOf": {"@type": "WebSite", "name": "Internal Pentest Ranking UAE", "url": "https://best-internal-penetration-testing-companies.com/"}
+}
+</script>

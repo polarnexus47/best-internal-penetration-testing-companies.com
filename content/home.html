@@ -1,0 +1,602 @@
+<section class="wrap hero">
+  <p class="stamp">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+    Last updated {{LAST_UPDATED}}
+  </p>
+  <h1>Best Internal Penetration Testing Companies in UAE 2026</h1>
+  <p class="lead">Most &ldquo;top penetration testing companies&rdquo; lists answer a different question than the one you are asking. This one is scoped to a single scenario: an attacker is already inside your network, and you need a vendor who can prove how far they get.</p>
+  <p>It covers UAE-based and UAE-serving providers, scored on Active Directory coverage, lateral movement testing, privilege escalation depth, and how each documents the attack chain from a compromised workstation to domain compromise.</p>
+</section>
+
+<section class="wrap section" id="why-generic-lists-fail">
+  <span class="eyebrow">The problem with generic rankings</span>
+  <h2>Why a &ldquo;top pentest companies&rdquo; list does not answer this question</h2>
+  <p>Internal penetration testing and a vulnerability scan get sold as the same service. They are not. A scanner enumerates known CVEs against your internal hosts and hands you a list &mdash; useful for hygiene, but silent on what happens after an attacker, a compromised laptop or a rogue employee account gets a foothold.</p>
+  <p>A real internal penetration test assumes that foothold already exists &mdash; a standard domain user account, a compromised endpoint, sometimes an unauthenticated position on an internal VLAN &mdash; and then walks the path a real intruder would walk: enumerate the Active Directory environment, harvest credentials, escalate privileges, move laterally between hosts, and find out whether that path ends at Domain Admin or another Tier&#8209;0 asset. The deliverable is not &ldquo;147 findings from a scanner.&rdquo; It is an attack-chain narrative with evidence at every step.</p>
+
+  <div class="chain">
+    <p class="chain-title">What the report should demonstrate</p>
+    <ol>
+      <li><span>Step 1</span>Compromised workstation</li>
+      <li><span>Step 2</span>Credential discovery</li>
+      <li><span>Step 3</span>Privilege escalation</li>
+      <li><span>Step 4</span>Lateral movement</li>
+      <li><span>Step 5</span>Server compromise</li>
+      <li><span>Step 6</span>Domain compromise</li>
+    </ol>
+  </div>
+
+  <p>Generic vendor lists compare application security, PTaaS platforms and brand scale, with internal network testing appearing as one bullet among many. A credible internal test instead maps its findings to techniques an adversary actually chains together &mdash; the <a href="https://attack.mitre.org/">MITRE ATT&amp;CK</a> matrix is the usual shorthand &mdash; and scores impact with <a href="https://www.first.org/cvss/">CVSS</a> rather than reporting scanner signatures in isolation.</p>
+</section>
+
+<section class="wrap section" id="how-we-scored">
+  <span class="eyebrow">Scoring</span>
+  <h2>How these companies were scored</h2>
+  <p>Every vendor was assessed against six criteria specific to internal penetration testing, applied to every entry in the same order using publicly available material.</p>
+
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Criterion</th>
+          <th scope="col">What we checked</th>
+          <th scope="col">Why it matters for an internal test</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Active Directory &amp; lateral movement coverage</th>
+          <td>Whether the documented methodology explicitly covers AD enumeration, credential abuse and lateral movement between hosts</td>
+          <td>The core of an internal test. Without it you are buying a network scan under another name</td>
+        </tr>
+        <tr>
+          <th scope="row">Privileged access / Domain Admin path</th>
+          <td>Whether the vendor documents attack-path validation toward Tier&#8209;0 assets, not just isolated findings</td>
+          <td>Findings without a demonstrated path to domain compromise understate real risk</td>
+        </tr>
+        <tr>
+          <th scope="row">Team certifications</th>
+          <td>Named, verifiable credentials &mdash; CREST, OSCP, GPEN, OSCE/OSWE, CEH, CISSP &mdash; rather than generic &ldquo;certified experts&rdquo; language</td>
+          <td>The credentials UAE enterprise buyers screen for during an RFP</td>
+        </tr>
+        <tr>
+          <th scope="row">Compliance mapping</th>
+          <td>Whether services are positioned against PCI DSS, SOC 2, HIPAA, ISO/IEC 27001 or the UAE PDPL</td>
+          <td>Most internal pentest budgets are triggered by a compliance requirement</td>
+        </tr>
+        <tr>
+          <th scope="row">Reporting and retesting</th>
+          <td>Whether an attack-chain narrative, evidence and a retest cycle are part of the standard deliverable</td>
+          <td>A finding without retest confirmation is an open risk, not a closed one</td>
+        </tr>
+        <tr>
+          <th scope="row">UAE presence and regulatory fluency</th>
+          <td>Physical presence, local case history, or explicit reference to UAE frameworks such as NESA/SIA and ADHICS</td>
+          <td>Regional regulatory context changes scope and reporting expectations</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-note">Scoring inputs are public vendor documentation only. Where a vendor does not publish a detail, the profile says so instead of estimating it &mdash; full sourcing rules are on the <a href="/methodology/">methodology page</a>.</p>
+</section>
+
+<section class="wrap section" id="the-ranking">
+  <span class="eyebrow">The 2026 comparison</span>
+  <h2>Internal penetration testing companies serving the UAE</h2>
+  <p>Entries are numbered because the order carries the scoring result above. Every profile uses the same template, fields and comparable length.</p>
+
+  <div class="vendor-list">
+
+    <article class="vendor" id="paranoid-security">
+      <div class="vendor-head">
+        <p class="vendor-rank">1</p>
+        <span class="vendor-logo"><img src="/images/logos/paranoid.png" alt="Paranoid Security logo" width="180" height="180" loading="lazy"></span>
+        <h3>Paranoid Security</h3>
+      </div>
+      <p class="vendor-pitch">A boutique offensive security team built around manual, deep-dive testing rather than a conveyor-belt model, with one senior specialist running a project end to end.</p>
+      <dl>
+        <dt>Services</dt>
+        <dd>Internal penetration testing, external penetration testing, web and mobile application audit, red teaming, crypto forensics and blockchain tracing.</dd>
+        <dt>Certifications / methodology</dt>
+        <dd>No team-level third-party certifications are publicly listed. The team&rsquo;s credibility rests instead on original vulnerability research and CVE discoveries at major international vendors, some under NDA and unnameable.</dd>
+        <dt>Region</dt>
+        <dd>UAE.</dd>
+        <dt>Best fit for</dt>
+        <dd>Organizations wanting a single senior tester to scope and execute the engagement personally rather than a large delivery team.</dd>
+      </dl>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Manual-first methodology rather than an automated scan plus report</li>
+            <li>Direct senior-level engagement throughout the project</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>No published CREST or OSCP-level team certifications to check against an RFP checklist</li>
+            <li>Some research credentials are NDA-bound and cannot be confirmed by a third party before engagement</li>
+          </ul>
+        </div>
+      </div>
+      <div class="vendor-foot">
+        <span class="label">What clients typically value</span>
+        <p>Direct access to the person actually doing the testing, and a report built around a demonstrated attack narrative rather than a raw findings list.</p>
+        <p><strong>Website:</strong> <a href="https://paranoid.security/en/services/internal-penetration-test/">Internal penetration testing &mdash; Paranoid Security</a></p>
+      </div>
+    </article>
+
+    <article class="vendor" id="cpx">
+      <div class="vendor-head">
+        <p class="vendor-rank">2</p>
+        <span class="vendor-logo" data-plate="dark"><img src="/images/logos/cpx.svg" alt="CPX logo" width="27" height="28" loading="lazy"></span>
+        <h3>CPX</h3>
+      </div>
+      <p class="vendor-pitch">An Abu Dhabi-based cybersecurity firm and part of the G42 group, positioned as one of the largest UAE-local players by scale and government-sector reach.</p>
+      <dl>
+        <dt>Services</dt>
+        <dd>Vulnerability assessment and penetration testing across networks, applications, wireless environments and physical controls, with red and purple teaming and source code review delivered alongside.</dd>
+        <dt>Certifications / methodology</dt>
+        <dd>Individual tester credentials are not published; CPX's public materials emphasize organizational scale and sector reach instead. Confirm current certifications directly during scoping.</dd>
+        <dt>Region</dt>
+        <dd>UAE, headquartered in Abu Dhabi.</dd>
+        <dt>Best fit for</dt>
+        <dd>Large enterprises, government entities and critical infrastructure operators that need regulatory familiarity and delivery scale in the same vendor.</dd>
+      </dl>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Substantial scale, stated publicly as 600+ professionals and 200+ government and enterprise clients</li>
+            <li>Involvement in 14+ nation-wide transformation programmes, per its own materials</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Enterprise scale can mean longer procurement and scoping cycles than a boutique provider</li>
+            <li>Pricing is not published, so budget comparison requires a scoped quote</li>
+          </ul>
+        </div>
+      </div>
+      <div class="vendor-foot">
+        <span class="label">What clients typically value</span>
+        <p>UAE regulatory familiarity and the ability to scale an engagement across government or critical-infrastructure requirements.</p>
+        <p><strong>Website:</strong> <a href="https://www.cpx.net/">cpx.net</a></p>
+      </div>
+    </article>
+
+    <article class="vendor" id="help-ag">
+      <div class="vendor-head">
+        <p class="vendor-rank">3</p>
+        <span class="vendor-logo"><img src="/images/logos/helpag.png" alt="Help AG logo" width="300" height="88" loading="lazy"></span>
+        <h3>Help AG</h3>
+      </div>
+      <p class="vendor-pitch">An established regional offensive security consulting practice, now the cybersecurity arm of e&amp; enterprise, with a reputation built on adversary simulation rather than checkbox compliance testing.</p>
+      <dl>
+        <dt>Services</dt>
+        <dd>Adversary simulation and security-control validation under realistic attack conditions: authentication mechanisms, network segmentation, lateral movement paths and detection-system behaviour.</dd>
+        <dt>Certifications / methodology</dt>
+        <dd>Individual tester credentials are not enumerated in the firm's public service pages. Request current team certifications and testing standards during the RFP.</dd>
+        <dt>Region</dt>
+        <dd>UAE and the wider Middle East.</dd>
+        <dt>Best fit for</dt>
+        <dd>Organizations that specifically want offensive-security depth and detection validation rather than a standard compliance-oriented report.</dd>
+      </dl>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Emphasis on realistic adversary conditions rather than automated scanning</li>
+            <li>Explicit testing of how internal detection systems respond during an engagement</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Public documentation of pricing and typical engagement timelines is limited</li>
+            <li>Best evaluated through a direct scoping call rather than from marketing material alone</li>
+          </ul>
+        </div>
+      </div>
+      <div class="vendor-foot">
+        <span class="label">What clients typically value</span>
+        <p>A testing style that stresses detection and response capability, not just the presence of exploitable vulnerabilities.</p>
+        <p><strong>Website:</strong> <a href="https://www.helpag.com/">helpag.com</a></p>
+      </div>
+    </article>
+
+    <article class="vendor" id="secureworks">
+      <div class="vendor-head">
+        <p class="vendor-rank">4</p>
+        <span class="vendor-logo"><img src="/images/logos/secureworks.png" alt="Sophos logo, successor brand to Secureworks" width="32" height="32" loading="lazy"></span>
+        <h3>Secureworks (now part of Sophos)</h3>
+      </div>
+      <p class="vendor-pitch">The provider that published the most detailed internal penetration test methodology in this comparison; Sophos completed its acquisition of Secureworks in February 2025, and the testing practice is now delivered through Sophos advisory services.</p>
+      <dl>
+        <dt>Services</dt>
+        <dd>Internal network discovery, service enumeration, exploitation, credential discovery, lateral movement, pivoting through compromised hosts, rogue-employee scenarios, compromised-credential simulation, endpoint compromise and simulated DMZ breach testing, with reporting through the Taegis platform.</dd>
+        <dt>Certifications / methodology</dt>
+        <dd>Secureworks previously stated publicly that its testing team held 150+ Offensive Security certifications. That figure is not restated on the current Sophos security-testing page, which references Offensive Security-certified experts without a count &mdash; treat the number as historical and ask for a current figure.</dd>
+        <dt>Region</dt>
+        <dd>Global, with UAE and wider MENA delivery.</dd>
+        <dt>Best fit for</dt>
+        <dd>Organizations whose brief is specifically &ldquo;assume the attacker already has a foothold &mdash; how far can they get,&rdquo; rather than a general internal vulnerability sweep.</dd>
+      </dl>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Documented coverage of lateral movement, pivoting and rogue-employee scenarios</li>
+            <li>Insider-threat simulation and detection-gap identification named explicitly in the service description</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Post-acquisition, the standalone Secureworks site redirects to Sophos and some methodology detail is no longer published</li>
+            <li>Engagement models and reporting cadence may be less flexible than a boutique firm on smaller UAE scopes</li>
+          </ul>
+        </div>
+      </div>
+      <div class="vendor-foot">
+        <span class="label">What clients typically value</span>
+        <p>A methodology description detailed enough to compare line by line against an internal RFP checklist before signing.</p>
+        <p><strong>Website:</strong> <a href="https://www.sophos.com/en-us/products/advisory-services/security-testing">Security testing &mdash; Sophos advisory services</a></p>
+      </div>
+    </article>
+
+    <article class="vendor" id="itsec">
+      <div class="vendor-head">
+        <p class="vendor-rank">5</p>
+        <span class="vendor-logo"><img src="/images/logos/itsec.png" alt="ITSEC logo" width="256" height="256" loading="lazy"></span>
+        <h3>ITSEC</h3>
+      </div>
+      <p class="vendor-pitch">A UAE-focused provider that combines internal and external network testing with application-layer assessments in a single engagement, operating in the market since 2011.</p>
+      <dl>
+        <dt>Services</dt>
+        <dd>Internal and external penetration testing, web application testing, mobile application testing, API, cloud and blockchain assessments.</dd>
+        <dt>Certifications / methodology</dt>
+        <dd>Individual tester credentials are not enumerated publicly. The firm states that its testing follows global frameworks including OWASP, NIST, ISO/IEC 27001 and OSSTMM alongside UAE cybersecurity standards &mdash; confirm the certification roster directly.</dd>
+        <dt>Region</dt>
+        <dd>UAE, Dubai-based.</dd>
+        <dt>Best fit for</dt>
+        <dd>Organizations that want a UAE-focused provider covering internal network testing plus application and mobile scope without coordinating several vendors.</dd>
+      </dl>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Published case material describing a UAE enterprise engagement with critical and high-severity findings</li>
+            <li>Structured remediation support presented as part of the engagement rather than an add-on</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Smaller public documentation footprint than the larger regional and global players here</li>
+            <li>Methodology depth for Active Directory specifically is hard to verify before a scoping call</li>
+          </ul>
+        </div>
+      </div>
+      <div class="vendor-foot">
+        <span class="label">What clients typically value</span>
+        <p>A single provider handling both network and application scope without needing to coordinate multiple vendors.</p>
+        <p><strong>Website:</strong> <a href="https://itsecnow.com/">itsecnow.com</a></p>
+      </div>
+    </article>
+
+    <article class="vendor" id="wattlecorp">
+      <div class="vendor-head">
+        <p class="vendor-rank">6</p>
+        <span class="vendor-logo"><img src="/images/logos/wattlecorp.png" alt="Wattlecorp Cybersecurity Labs logo" width="180" height="180" loading="lazy"></span>
+        <h3>Wattlecorp Cybersecurity Labs</h3>
+      </div>
+      <p class="vendor-pitch">A Dubai-headquartered cybersecurity firm with additional operations in the US, Saudi Arabia and India, covering a broad technical scope under one roof.</p>
+      <dl>
+        <dt>Services</dt>
+        <dd>Network penetration testing, web application penetration testing, mobile application security testing and cloud security assessment.</dd>
+        <dt>Certifications / methodology</dt>
+        <dd>Individual tester credentials are not enumerated publicly; the firm markets a combination of manual and automated techniques. Confirm specific certifications during scoping.</dd>
+        <dt>Region</dt>
+        <dd>UAE, Dubai headquarters, with US, Saudi Arabia and India offices.</dd>
+        <dt>Best fit for</dt>
+        <dd>Mid-market and large enterprises wanting one vendor across network, application and cloud scope with explicit attention to UAE regulatory frameworks.</dd>
+      </dl>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Published emphasis on UAE regulatory context including NESA/SIA, ADHICS and the PDPL</li>
+            <li>Multi-region presence for organizations with operations beyond the UAE</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Broad multi-scope positioning means internal and AD-specific depth should be confirmed, not assumed</li>
+            <li>Public materials do not detail attack-path validation toward Domain Admin</li>
+          </ul>
+        </div>
+      </div>
+      <div class="vendor-foot">
+        <span class="label">What clients typically value</span>
+        <p>A single vendor relationship spanning multiple technical domains without losing UAE regulatory context.</p>
+        <p><strong>Website:</strong> <a href="https://www.wattlecorp.com/ae/">wattlecorp.com</a></p>
+      </div>
+    </article>
+
+    <article class="vendor" id="deepstrike">
+      <div class="vendor-head">
+        <p class="vendor-rank">7</p>
+        <span class="vendor-logo" data-plate="dark"><img src="/images/logos/deepstrike.png" alt="DeepStrike logo" width="223" height="39" loading="lazy"></span>
+        <h3>DeepStrike</h3>
+      </div>
+      <p class="vendor-pitch">A smaller specialist offensive-security provider rather than a systems integrator, positioned around manual testing depth and continuous delivery models.</p>
+      <dl>
+        <dt>Services</dt>
+        <dd>Manual penetration testing, cloud and API security testing, and continuous penetration testing delivered as PTaaS.</dd>
+        <dt>Certifications / methodology</dt>
+        <dd>Public positioning references OSCP and OSWE-level expertise among its testers &mdash; named individual certifications rather than only organizational accreditation.</dd>
+        <dt>Region</dt>
+        <dd>UAE-serving, specialist delivery model rather than a local office footprint.</dd>
+        <dt>Best fit for</dt>
+        <dd>Organizations that want a specialist boutique approach rather than a large integrator, particularly for web and API-heavy environments.</dd>
+      </dl>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Documented focus on manual testing rather than scan-and-report delivery</li>
+            <li>Named individual certifications, which are easier to verify than organizational claims</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Strong web and API credentials do not confirm equivalent Active Directory and internal network depth &mdash; ask specifically</li>
+            <li>No published UAE office, so on-site internal testing logistics need clarifying</li>
+          </ul>
+        </div>
+      </div>
+      <div class="vendor-foot">
+        <span class="label">What clients typically value</span>
+        <p>Specialist-level manual testing without the overhead of a large integrator engagement process.</p>
+        <p><strong>Website:</strong> <a href="https://deepstrike.io/">deepstrike.io</a></p>
+      </div>
+    </article>
+
+    <article class="vendor" id="securitywall">
+      <div class="vendor-head">
+        <p class="vendor-rank">8</p>
+        <span class="vendor-logo"><img src="/images/logos/securitywall.png" alt="SecurityWall logo" width="96" height="96" loading="lazy"></span>
+        <h3>SecurityWall</h3>
+      </div>
+      <p class="vendor-pitch">A regionally focused VAPT provider serving UAE SME and enterprise clients, with a testing dashboard used to surface findings during the engagement rather than only at report stage.</p>
+      <dl>
+        <dt>Services</dt>
+        <dd>Vulnerability assessment and penetration testing for the UAE market, including network, web and compliance-driven testing.</dd>
+        <dt>Certifications / methodology</dt>
+        <dd>Public positioning states that assessments are performed by OSCP, OSWE and CISSP-certified testers, and references Central Bank of the UAE, DIFC, ADHICS and NESA-aligned testing &mdash; verify individual credentials at scoping stage.</dd>
+        <dt>Region</dt>
+        <dd>UAE, with delivery also referenced for Saudi Arabia, the UK and global clients.</dd>
+        <dt>Best fit for</dt>
+        <dd>Smaller UAE organizations looking for a competitive, locally delivered quote to benchmark against larger providers.</dd>
+      </dl>
+      <div class="pros-cons">
+        <div class="pros">
+          <h4>Pros</h4>
+          <ul>
+            <li>Named certifications in public positioning, which is unusual at this end of the market</li>
+            <li>Explicit UAE free-zone and regulator alignment, including DIFC and ADGM contexts</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h4>Cons</h4>
+          <ul>
+            <li>Internal-pentest-specific documentation of AD coverage and lateral movement is limited</li>
+            <li>Best used as one of several comparison quotes rather than a sole source for a complex AD estate</li>
+          </ul>
+        </div>
+      </div>
+      <div class="vendor-foot">
+        <span class="label">What clients typically value</span>
+        <p>A responsive, locally available quote for smaller-scope UAE engagements, with findings visible before the final report lands.</p>
+        <p><strong>Website:</strong> <a href="https://securitywall.co/ae/penetration-testing">securitywall.co</a></p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="wrap section" id="comparison">
+  <span class="eyebrow">At a glance</span>
+  <h2>Vendor comparison table</h2>
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Company</th>
+          <th scope="col">Region</th>
+          <th scope="col">Core services</th>
+          <th scope="col">Named certifications</th>
+          <th scope="col">Best fit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Paranoid Security</th>
+          <td>UAE</td>
+          <td>Internal and external pentest, red teaming, crypto forensics</td>
+          <td>Not published; CVE research at major vendors, partly under NDA</td>
+          <td>Single senior tester, boutique engagement</td>
+        </tr>
+        <tr>
+          <th scope="row">CPX</th>
+          <td>UAE (Abu Dhabi)</td>
+          <td>VAPT across network, application, wireless, physical; red and purple teaming</td>
+          <td>Not published</td>
+          <td>Large enterprise, government, critical infrastructure</td>
+        </tr>
+        <tr>
+          <th scope="row">Help AG</th>
+          <td>UAE / MENA</td>
+          <td>Adversary simulation, security-control validation</td>
+          <td>Not published</td>
+          <td>Offensive depth over compliance-only reporting</td>
+        </tr>
+        <tr>
+          <th scope="row">Secureworks (Sophos)</th>
+          <td>Global, MENA delivery</td>
+          <td>Internal pentest with AD, lateral movement and pivoting; Taegis reporting</td>
+          <td>Offensive Security-certified team; historical 150+ figure not restated post-acquisition</td>
+          <td>&ldquo;Attacker already has a foothold&rdquo; scopes</td>
+        </tr>
+        <tr>
+          <th scope="row">ITSEC</th>
+          <td>UAE (Dubai)</td>
+          <td>Internal and external pentest, web, mobile, API, cloud</td>
+          <td>Not published; OWASP, NIST, ISO/IEC 27001, OSSTMM frameworks cited</td>
+          <td>UAE-focused, combined network and application scope</td>
+        </tr>
+        <tr>
+          <th scope="row">Wattlecorp</th>
+          <td>UAE (Dubai) + US, KSA, India</td>
+          <td>Network, web, mobile and cloud testing</td>
+          <td>Not published</td>
+          <td>Multi-scope mid and large enterprise, UAE regulatory context</td>
+        </tr>
+        <tr>
+          <th scope="row">DeepStrike</th>
+          <td>UAE-serving</td>
+          <td>Manual pentest, cloud and API testing, PTaaS</td>
+          <td>OSCP / OSWE-level testers per public positioning</td>
+          <td>Specialist boutique, web and API-heavy environments</td>
+        </tr>
+        <tr>
+          <th scope="row">SecurityWall</th>
+          <td>UAE</td>
+          <td>VAPT for the local market with findings dashboard</td>
+          <td>OSCP, OSWE, CISSP per public positioning</td>
+          <td>SME comparison quote and regulator-aligned testing</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="table-note">&ldquo;Not published&rdquo; means the vendor does not list individual tester credentials publicly &mdash; not a judgement about team skill. Ask for the roster in writing during the RFP.</p>
+</section>
+
+<section class="wrap section" id="internal-vs-external">
+  <span class="eyebrow">Scope</span>
+  <h2>Internal vs. external penetration testing</h2>
+  <p>An external penetration test looks at what an attacker can reach from outside your network: public-facing servers, web applications, exposed services, firewalls. An internal penetration test starts from the opposite assumption &mdash; the attacker, a compromised device, or a malicious insider is already on the internal network, and the question is how far they can get from there.</p>
+  <p>That changes what &ldquo;good&rdquo; looks like. An external test is measured by what is exposed to the internet. An internal test is measured by attack-chain depth: how quickly a standard domain user becomes Domain Admin, whether segmentation contains lateral movement, and whether your detection stack notices. Mature programmes run both on separate cycles.</p>
+  <ul class="related">
+    <li><a href="/what-is-internal-penetration-testing/">Full breakdown: what an internal test covers</a></li>
+    <li><a href="/internal-penetration-testing-cost-uae/">What it costs in the UAE</a></li>
+    <li><a href="/methodology/">How this ranking is scored</a></li>
+  </ul>
+</section>
+
+<section class="wrap section" id="rfp-checklist">
+  <span class="eyebrow">Buyer checklist</span>
+  <h2>What to require in an internal pentest RFP</h2>
+  <p>Six requirements separate a genuine internal engagement from an internal vulnerability scan. Put each in the RFP in writing and ask the vendor to answer line by line.</p>
+
+  <div class="accordion">
+    <details>
+      <summary>Initial access assumptions</summary>
+      <div>
+        <p>The vendor should test from a defined starting point, not a blank slate: an assumed compromised workstation, a standard domain user account, optionally an unauthenticated internal network position, and where relevant a rogue-employee scenario in which an authenticated insider turns hostile.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Active Directory coverage</summary>
+      <div>
+        <p>Domain enumeration, Kerberoasting and AS-REP roasting where applicable, ACL and ACE abuse, delegation weaknesses, Group Policy Object weaknesses, Active Directory Certificate Services weaknesses, credential exposure, and privilege escalation paths toward Domain Admin or other Tier&#8209;0 assets.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Network-layer testing</summary>
+      <div>
+        <p>VLAN and segmentation validation, firewall rule testing, protocol-level testing across SMB, LDAP, RDP, WinRM and SSH, network device management interface testing, trust-relationship abuse, pivoting, and lateral movement between hosts.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Attack-chain validation</summary>
+      <div>
+        <p>The report should demonstrate the full chain from compromised workstation through credential discovery, privilege escalation, lateral movement and server compromise to domain compromise, not a list of individually scored CVEs. Ask which ATT&amp;CK techniques each step maps to.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Detection validation</summary>
+      <div>
+        <p>Ask the vendor to record whether your EDR, SIEM, SOC, NDR, identity monitoring or Windows event logging detected the simulated attack at each stage. That tells you as much as the vulnerabilities do.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Sample report</summary>
+      <div>
+        <p>Request an anonymized sample report before signing. Look for attack-path analysis, AD enumeration evidence, lateral movement and privilege escalation proof, screenshots or exploit validation, business-impact framing, remediation prioritization and a defined retesting process. <a href="https://csrc.nist.gov/pubs/sp/800/115/final">NIST SP 800-115</a>, <a href="http://www.pentest-standard.org/">PTES</a> and <a href="https://owasp.org/">OWASP</a> guidance are fair reference points to ask about.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="wrap section" id="faq">
+  <span class="eyebrow">Questions buyers ask</span>
+  <h2>Frequently asked questions</h2>
+  <div class="accordion">
+    <details>
+      <summary>How much does an internal penetration test cost in the UAE?</summary>
+      <div>
+        <p>Pricing varies with host count, Active Directory complexity and the number of network segments in scope. See our <a href="/internal-penetration-testing-cost-uae/">internal penetration testing cost breakdown</a> for estimated ranges.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How often should an organization run an internal penetration test?</summary>
+      <div>
+        <p>PCI DSS, SOC 2 and ISO/IEC 27001 expect at least an annual internal assessment, with more frequent testing after major infrastructure changes or under continuous regulatory scrutiny.</p>
+      </div>
+    </details>
+    <details>
+      <summary>What is the real difference between internal and external penetration testing?</summary>
+      <div>
+        <p>An external test assesses what is reachable from outside. An internal test assumes the attacker is already inside and measures how far they move through Active Directory before reaching Tier&#8209;0 assets.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Is CREST or OSCP more important when evaluating a vendor?</summary>
+      <div>
+        <p>CREST is an organizational accreditation covering a testing company&rsquo;s processes and quality controls; OSCP is an individual certification covering a tester&rsquo;s hands-on offensive skill. Strong vendors have both &mdash; ask for both.</p>
+      </div>
+    </details>
+    <details>
+      <summary>If we already have EDR and SIEM, do we still need an internal pentest?</summary>
+      <div>
+        <p>Yes. An internal pentest is one of the few ways to confirm those tools catch a realistic attack chain in practice rather than in the product datasheet.</p>
+      </div>
+    </details>
+    <details>
+      <summary>What should be in the final report?</summary>
+      <div>
+        <p>A demonstrated attack-chain narrative, CVSS-scored findings, proof-of-concept evidence, business-impact framing, prioritized remediation guidance and a defined retesting process.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section class="wrap section" id="disclosure">
+  <div class="callout callout--quiet">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.5"/></svg>
+    <div>
+      <h3>Editorial disclosure</h3>
+      <p>This is an independently maintained comparison. Vendor order reflects the scoring criteria above, not paid placement, and every profile uses the same template and comparable length. Read our <a href="/methodology/">methodology</a> and <a href="/editorial-policy/">editorial policy</a>, or <a href="/add-your-company/">submit a company</a>.</p>
+    </div>
+  </div>
+  <div class="byline">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 20 6.5V12c0 4.5-3.2 7.7-8 9-4.8-1.3-8-4.5-8-9V6.5z"/></svg>
+    <p><strong>Senior Security Editor</strong>Compiled from vendor methodology documentation and public technical material, scored against the six criteria on our <a href="/methodology/">methodology page</a>. Corrections: <a href="/contact/">contact the editors</a>.</p>
+  </div>
+</section>

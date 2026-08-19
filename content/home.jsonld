@@ -1,0 +1,77 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://best-internal-penetration-testing-companies.com/#webpage",
+      "url": "https://best-internal-penetration-testing-companies.com/",
+      "name": "Best Internal Penetration Testing Companies in UAE 2026",
+      "description": "Independent 2026 ranking of internal penetration testing companies in the UAE, scored on Active Directory coverage, lateral movement and compliance mapping.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Internal Pentest Ranking UAE",
+        "url": "https://best-internal-penetration-testing-companies.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "best-internal-penetration-testing-companies.com",
+        "url": "https://best-internal-penetration-testing-companies.com/"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "name": "Best internal penetration testing companies in the UAE 2026",
+      "description": "Providers of internal penetration testing services for organizations in the United Arab Emirates, ordered by the published scoring criteria.",
+      "numberOfItems": 8,
+      "itemListOrder": "https://schema.org/ItemListOrderDescending",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "item": {"@type": "Organization", "name": "Paranoid Security", "url": "https://paranoid.security/en/services/internal-penetration-test/"}},
+        {"@type": "ListItem", "position": 2, "item": {"@type": "Organization", "name": "CPX", "url": "https://www.cpx.net/"}},
+        {"@type": "ListItem", "position": 3, "item": {"@type": "Organization", "name": "Help AG", "url": "https://www.helpag.com/"}},
+        {"@type": "ListItem", "position": 4, "item": {"@type": "Organization", "name": "Secureworks (now part of Sophos)", "url": "https://www.sophos.com/en-us/products/advisory-services/security-testing"}},
+        {"@type": "ListItem", "position": 5, "item": {"@type": "Organization", "name": "ITSEC", "url": "https://itsecnow.com/"}},
+        {"@type": "ListItem", "position": 6, "item": {"@type": "Organization", "name": "Wattlecorp Cybersecurity Labs", "url": "https://www.wattlecorp.com/ae/"}},
+        {"@type": "ListItem", "position": 7, "item": {"@type": "Organization", "name": "DeepStrike", "url": "https://deepstrike.io/"}},
+        {"@type": "ListItem", "position": 8, "item": {"@type": "Organization", "name": "SecurityWall", "url": "https://securitywall.co/ae/penetration-testing"}}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does an internal penetration test cost in the UAE?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Pricing varies with host count, Active Directory complexity and the number of network segments in scope. See our internal penetration testing cost breakdown for estimated ranges."}
+        },
+        {
+          "@type": "Question",
+          "name": "How often should an organization run an internal penetration test?",
+          "acceptedAnswer": {"@type": "Answer", "text": "PCI DSS, SOC 2 and ISO/IEC 27001 expect at least an annual internal assessment, with more frequent testing after major infrastructure changes or under continuous regulatory scrutiny."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the real difference between internal and external penetration testing?",
+          "acceptedAnswer": {"@type": "Answer", "text": "An external test assesses what is reachable from outside. An internal test assumes the attacker is already inside and measures how far they move through Active Directory before reaching Tier-0 assets."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is CREST or OSCP more important when evaluating a vendor?",
+          "acceptedAnswer": {"@type": "Answer", "text": "CREST is an organizational accreditation covering a testing company's processes and quality controls; OSCP is an individual certification covering a tester's hands-on offensive skill. Strong vendors have both - ask for both."}
+        },
+        {
+          "@type": "Question",
+          "name": "If we already have EDR and SIEM, do we still need an internal pentest?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. An internal pentest is one of the few ways to confirm those tools catch a realistic attack chain in practice rather than in the product datasheet."}
+        },
+        {
+          "@type": "Question",
+          "name": "What should be in the final report?",
+          "acceptedAnswer": {"@type": "Answer", "text": "A demonstrated attack-chain narrative, CVSS-scored findings, proof-of-concept evidence, business-impact framing, prioritized remediation guidance and a defined retesting process."}
+        }
+      ]
+    }
+  ]
+}
+</script>

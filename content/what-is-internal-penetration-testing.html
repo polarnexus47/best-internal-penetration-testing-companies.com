@@ -1,0 +1,177 @@
+<section class="wrap hero">
+  <span class="eyebrow">Internal network security</span>
+  <h1>What is internal penetration testing?</h1>
+  <p class="lead">Internal penetration testing is a security assessment run from inside an organization's network, simulating what an attacker, a compromised device, or a malicious insider could do with a foothold behind the perimeter.</p>
+  <p>Unlike an external test, which asks what someone can reach from the internet, an internal test asks a different question: if someone is already inside, how far can they get, and what do they reach along the way?</p>
+</section>
+
+<section class="wrap section" id="why-it-matters">
+  <h2>Why the question is framed that way</h2>
+  <p>Most real-world breaches do not start and end at the perimeter. A phishing email compromises one laptop. A contractor's VPN credentials get reused. A misconfigured service account is discovered by someone browsing a file share. In each of those scenarios the interesting risk is not the initial entry point &mdash; it is what happens next, inside the network, and that is exactly what an internal penetration test is built to measure.</p>
+
+  <div class="callout">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 20 6.5V12c0 4.5-3.2 7.7-8 9-4.8-1.3-8-4.5-8-9V6.5z"/><path d="m9 12 2 2 4-4"/></svg>
+    <div>
+      <h3>The short definition</h3>
+      <p>A time-boxed, manually led assessment that starts from an assumed foothold inside the network and attempts to reach privileged assets &mdash; typically Domain Admin or another Tier&#8209;0 account &mdash; documenting every step of the path and whether the organization's own detection tooling noticed it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" id="stages">
+  <span class="eyebrow">Engagement structure</span>
+  <h2>How an internal penetration test is structured</h2>
+  <p>A properly scoped internal engagement works through seven stages. The names vary between vendors, but a report that skips stages four through six is not describing an internal penetration test.</p>
+
+  <div class="stages">
+    <article class="stage">
+      <span class="stage-no">Stage 1</span>
+      <p class="stage-h">Initial access assumption</p>
+      <p>The tester starts from a defined position rather than a blank network: a standard domain user account, a simulated compromised workstation, or in some scopes a physical or unauthenticated position on an internal VLAN. Rogue-employee scenarios, where an authenticated insider turns hostile, are sometimes run as a separate track.</p>
+    </article>
+    <article class="stage">
+      <span class="stage-no">Stage 2</span>
+      <p class="stage-h">Reconnaissance and enumeration</p>
+      <p>The tester maps the internal network: live hosts, open services, and critically the Active Directory structure. AD enumeration reveals domain trusts, group memberships, service accounts and misconfigurations that are not visible from outside the network at all.</p>
+    </article>
+    <article class="stage">
+      <span class="stage-no">Stage 3</span>
+      <p class="stage-h">Credential discovery and abuse</p>
+      <p>Techniques here include Kerberoasting and AS-REP roasting &mdash; extracting and cracking service-account credentials from Kerberos tickets &mdash; hunting for credentials left in scripts, shares or memory, and abusing weak or reused passwords. This stage frequently produces the engagement's first meaningful escalation.</p>
+    </article>
+    <article class="stage">
+      <span class="stage-no">Stage 4</span>
+      <p class="stage-h">Privilege escalation</p>
+      <p>Using the access and credentials gathered, the tester escalates from a standard user context toward higher-privilege accounts: local administrator first, then domain-level privileges. Common paths run through ACL and ACE abuse, Group Policy Object misconfigurations, and weaknesses in Active Directory Certificate Services.</p>
+    </article>
+    <article class="stage">
+      <span class="stage-no">Stage 5</span>
+      <p class="stage-h">Lateral movement and pivoting</p>
+      <p>The tester moves from the first compromised host to others using protocols such as SMB, RDP, WinRM and LDAP, and pivots through already-compromised systems to reach segments that are not directly accessible. This is where network segmentation and VLAN design either hold up or fail.</p>
+    </article>
+    <article class="stage">
+      <span class="stage-no">Stage 6</span>
+      <p class="stage-h">Domain compromise and Tier-0 validation</p>
+      <p>The engagement's central question gets answered here: does the attack chain reach Domain Admin or another Tier&#8209;0 asset? A mature report documents this as a narrative chain of specific steps with evidence, not a single line item marked critical.</p>
+    </article>
+    <article class="stage">
+      <span class="stage-no">Stage 7</span>
+      <p class="stage-h">Detection validation and reporting</p>
+      <p>Strong providers record whether the organization's own detection stack &mdash; EDR, SIEM, NDR, identity monitoring, Windows event logging &mdash; flagged any part of the attack chain as it happened. The final report combines that detection data with the attack narrative, CVSS-scored findings, evidence and prioritized remediation guidance.</p>
+    </article>
+  </div>
+
+  <div class="chain">
+    <p class="chain-title">The chain a credible report demonstrates end to end</p>
+    <ol>
+      <li><span>Step 1</span>Compromised workstation</li>
+      <li><span>Step 2</span>Credential discovery</li>
+      <li><span>Step 3</span>Privilege escalation</li>
+      <li><span>Step 4</span>Lateral movement</li>
+      <li><span>Step 5</span>Server compromise</li>
+      <li><span>Step 6</span>Domain compromise</li>
+    </ol>
+  </div>
+</section>
+
+<section class="wrap section" id="vs-external">
+  <span class="eyebrow">Comparison</span>
+  <h2>Internal vs. external penetration testing</h2>
+  <p>External penetration testing evaluates what is reachable from outside the organization: internet-facing servers, exposed services, web applications, VPN gateways and firewall configuration. It answers the question of what an anonymous attacker on the internet can find and exploit.</p>
+  <p>Internal penetration testing assumes that boundary has already been crossed &mdash; through phishing, a compromised contractor account, an unpatched exposed service, or an insider &mdash; and asks what happens from there. The two are complementary. An organization with a hardened perimeter can still run an internal network where a single compromised laptop leads directly to Domain Admin, and an external test alone would never surface that risk.</p>
+
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Dimension</th>
+          <th scope="col">External penetration test</th>
+          <th scope="col">Internal penetration test</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Starting position</th>
+          <td>Anonymous, on the public internet</td>
+          <td>Assumed foothold: domain user account or compromised workstation</td>
+        </tr>
+        <tr>
+          <th scope="row">Primary targets</th>
+          <td>Public web apps, VPN gateways, exposed services, firewall rules</td>
+          <td>Active Directory, file shares, service accounts, internal servers, segmentation</td>
+        </tr>
+        <tr>
+          <th scope="row">Signature techniques</th>
+          <td>Service enumeration, web exploitation, credential stuffing against exposed portals</td>
+          <td>AD enumeration, Kerberoasting, ACL abuse, lateral movement, pivoting</td>
+        </tr>
+        <tr>
+          <th scope="row">Definition of a good result</th>
+          <td>Nothing exploitable is exposed to the internet</td>
+          <td>The attack chain stalls before Tier&#8209;0, and detection fires along the way</td>
+        </tr>
+        <tr>
+          <th scope="row">Typical trigger</th>
+          <td>New public service, annual perimeter review</td>
+          <td>Compliance cycle, post-incident review, AD restructuring, merger</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="wrap section" id="vs-scanning">
+  <span class="eyebrow">The distinction vendors blur</span>
+  <h2>Internal penetration testing vs. vulnerability scanning</h2>
+  <p>A vulnerability scanner &mdash; an automated tool checking hosts against databases of known CVEs &mdash; is fast, cheap and useful for hygiene. It will tell you that a server runs an outdated service with a known vulnerability. It will not tell you whether that vulnerability can be chained with a misconfigured Group Policy Object and a reused local administrator password to reach Domain Admin in four steps.</p>
+
+  <div class="callout callout--warn">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4M12 17v.5"/></svg>
+    <div>
+      <h3>How to spot a scan sold as a pentest</h3>
+      <p>The report is sorted by CVSS score rather than by attack path. There is no narrative section. Evidence consists of tool output rather than screenshots of achieved access. No Active Directory objects are named. There is no statement about whether the client's EDR or SIEM detected anything. Retesting is quoted separately, if at all.</p>
+    </div>
+  </div>
+
+  <p>A real internal penetration test is manual-led even when it uses automated tooling to accelerate reconnaissance, and it produces an attack-chain narrative rather than an inventory. A report reading &ldquo;the scanner found 147 vulnerabilities, ranked by CVSS&rdquo; without a demonstrated exploitation path is not an internal penetration test, regardless of the label on the cover page. Recognized methodology references &mdash; <a href="https://csrc.nist.gov/pubs/sp/800/115/final">NIST SP 800-115</a>, the <a href="http://www.pentest-standard.org/">Penetration Testing Execution Standard</a> and <a href="https://owasp.org/">OWASP</a> testing guidance &mdash; all separate manual exploitation from automated scanning for this reason.</p>
+</section>
+
+<section class="wrap section" id="who-needs-it">
+  <span class="eyebrow">Triggers</span>
+  <h2>Who needs an internal penetration test</h2>
+  <p>Internal testing becomes a priority rather than a nice-to-have in a specific set of situations. Four of them account for most UAE engagements.</p>
+
+  <div class="stages">
+    <article class="stage">
+      <span class="stage-no">Trigger 1</span>
+      <p class="stage-h">A compliance or certification cycle</p>
+      <p>Organizations preparing for PCI DSS, SOC 2 or ISO/IEC 27001 certification or renewal, where an internal assessment is expected as part of the control evidence.</p>
+    </article>
+    <article class="stage">
+      <span class="stage-no">Trigger 2</span>
+      <p class="stage-h">Regulated data handling</p>
+      <p>Entities operating under UAE-specific data protection obligations including the UAE PDPL, or sector frameworks such as NESA/SIA for critical infrastructure and ADHICS in healthcare. HIPAA and GDPR obligations apply where organizations serve those markets.</p>
+    </article>
+    <article class="stage">
+      <span class="stage-no">Trigger 3</span>
+      <p class="stage-h">Significant infrastructure change</p>
+      <p>Mergers, new data centres, cloud migration of identity services, or major Active Directory restructuring &mdash; each of which can quietly create new attack paths between segments that were previously isolated.</p>
+    </article>
+    <article class="stage">
+      <span class="stage-no">Trigger 4</span>
+      <p class="stage-h">Detection investment that needs validating</p>
+      <p>Organizations that have already bought EDR, SIEM or identity monitoring and want evidence that those tools catch a realistic internal attack chain, rather than trusting the vendor's claims.</p>
+    </article>
+  </div>
+
+  <ul class="related">
+    <li><a href="/">See the 2026 UAE vendor ranking</a></li>
+    <li><a href="/internal-penetration-testing-cost-uae/">Cost benchmarks before you request quotes</a></li>
+    <li><a href="/methodology/">How vendors are scored here</a></li>
+  </ul>
+
+  <div class="byline">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 20 6.5V12c0 4.5-3.2 7.7-8 9-4.8-1.3-8-4.5-8-9V6.5z"/></svg>
+    <p><strong>Senior Security Editor</strong>Writes the technical explainers on this site, working from published testing standards and vendor methodology documentation. Corrections: <a href="/contact/">contact the editors</a>.</p>
+  </div>
+</section>
