@@ -66,6 +66,10 @@ wide tables and the attack-chain rail scroll inside their own containers on smal
 
 ## Vendor logos
 
+`images/icons/` holds the two editorial role avatars (`avatar-editor.svg`,
+`avatar-reviewer.svg`) plus the site favicon source. They are role illustrations, not
+portraits of real people, and the alt text must keep saying so.
+
 `images/logos/` holds official logos and site icons fetched from each vendor's own site, used
 nominatively to identify the services being compared. Two plates render on a dark background
 (`data-plate="dark"`) because those logos are white-on-transparent. Every plate is the same size.

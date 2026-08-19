@@ -729,7 +729,7 @@ details > div > :last-child { margin-bottom: 0; }
 
 .byline {
   display: flex;
-  gap: 12px;
+  gap: 16px;
   align-items: flex-start;
   font-size: 14px;
   line-height: 22px;
@@ -738,8 +738,45 @@ details > div > :last-child { margin-bottom: 0; }
   padding-top: 20px;
   margin-top: 8px;
 }
+.byline img { flex: none; width: 52px; height: 52px; }
 .byline svg { flex: none; color: var(--primary); margin-top: 2px; }
-.byline strong { display: block; }
+.byline strong { display: block; color: var(--on-surface); }
+.byline p { margin: 0; }
+
+/* ---------- Editorial roles (about page) ---------- */
+
+.team {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.team-member {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  background: var(--surface-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--r-md);
+  padding: 20px;
+  box-shadow: var(--lift);
+}
+.team-member img { flex: none; width: 72px; height: 72px; }
+.team-member p { font-size: 15px; line-height: 23px; margin: 0; }
+
+.team-role {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 6px !important;
+}
+
+@media (min-width: 768px) {
+  .team { grid-template-columns: 1fr 1fr; }
+}
 
 .legal p, .legal li { font-size: 15px; line-height: 25px; }
 

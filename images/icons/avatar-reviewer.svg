@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Illustrated avatar representing the Technical Reviewer role">
+  <defs>
+    <clipPath id="rv-frame"><circle cx="64" cy="64" r="62"/></clipPath>
+    <clipPath id="rv-head"><circle cx="64" cy="56" r="23"/></clipPath>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="#e3ebf4"/>
+  <g clip-path="url(#rv-frame)">
+    <!-- shoulders -->
+    <path d="M14 128c0-27 22-42 50-42s50 15 50 42z" fill="#0a192f"/>
+    <!-- neck -->
+    <rect x="56" y="72" width="16" height="18" fill="#2b4166"/>
+    <!-- crew collar with accent placket -->
+    <path d="M50 90h28v5a14 14 0 0 1-28 0z" fill="#112240"/>
+    <path d="M64 98v14" fill="none" stroke="#00bfa5" stroke-width="4" stroke-linecap="round"/>
+    <!-- tied-back hair sits behind the head -->
+    <circle cx="86" cy="44" r="9" fill="#1b2b4a"/>
+    <!-- head -->
+    <circle cx="64" cy="56" r="23" fill="#2b4166"/>
+    <!-- swept fringe: taller cap on one side, clipped to the head -->
+    <g clip-path="url(#rv-head)">
+      <path d="M38 31h52v10c-10 0-16 5-30 5-10 0-16-3-22-3z" fill="#1b2b4a"/>
+      <rect x="38" y="31" width="9" height="24" fill="#1b2b4a"/>
+    </g>
+  </g>
+  <circle cx="64" cy="64" r="61" fill="none" stroke="#bbcac4" stroke-width="2"/>
+  <!-- role badge: shield with check -->
+  <circle cx="103" cy="103" r="19" fill="#006b5c" stroke="#f7f9fb" stroke-width="3"/>
+  <path d="M103 93.5l8 3.5v6c0 5-3.3 8.4-8 9.5-4.7-1.1-8-4.5-8-9.5v-6z" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M99.5 103l3 3 4.5-5" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

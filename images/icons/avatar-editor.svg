@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Illustrated avatar representing the Senior Security Editor role">
+  <defs>
+    <clipPath id="ed-frame"><circle cx="64" cy="64" r="62"/></clipPath>
+    <clipPath id="ed-head"><circle cx="64" cy="56" r="23"/></clipPath>
+  </defs>
+  <circle cx="64" cy="64" r="62" fill="#eaeef3"/>
+  <g clip-path="url(#ed-frame)">
+    <!-- shoulders -->
+    <path d="M14 128c0-27 22-42 50-42s50 15 50 42z" fill="#112240"/>
+    <!-- neck -->
+    <rect x="56" y="72" width="16" height="18" fill="#24395c"/>
+    <!-- open collar, accent -->
+    <path d="M53 89l11 15 11-15" fill="none" stroke="#00bfa5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- head -->
+    <circle cx="64" cy="56" r="23" fill="#24395c"/>
+    <!-- short crop: full-width cap clipped to the head -->
+    <g clip-path="url(#ed-head)">
+      <rect x="38" y="31" width="52" height="17" fill="#0a192f"/>
+      <rect x="38" y="31" width="8" height="26" fill="#0a192f"/>
+      <rect x="82" y="31" width="8" height="26" fill="#0a192f"/>
+    </g>
+  </g>
+  <circle cx="64" cy="64" r="61" fill="none" stroke="#bbcac4" stroke-width="2"/>
+  <!-- role badge: pen -->
+  <circle cx="103" cy="103" r="19" fill="#006b5c" stroke="#f7f9fb" stroke-width="3"/>
+  <path d="M94 112l2.5-7.5 8-8 5.5 5.5-8 8z" fill="#ffffff"/>
+  <path d="M96.5 104.5l5.5 5.5" fill="none" stroke="#006b5c" stroke-width="1.8"/>
+</svg>
